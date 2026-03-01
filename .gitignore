@@ -1,0 +1,25 @@
+# Agent working directory
+.agents-work/
+
+# Test keys/certs generated during tests
+test_key.pem
+test_cert.pem
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
